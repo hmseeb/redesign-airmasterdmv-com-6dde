@@ -25,6 +25,11 @@
       "source": "/admin",
       "destination": "https://vision.leadrai.com/site-admin/site-fc6ddc0b4661cd3bc816faba2155d8907759",
       "permanent": false
+    },
+    {
+      "source": "/review",
+      "destination": "https://vision.leadrai.com/r/Y0_GDlXf8LgUA22dQOJATjMECQTXa9grKOf9hVcsdQ8",
+      "permanent": false
     }
   ]
 }
