@@ -276,6 +276,19 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--blue);outline-of
 .phones li{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:2px solid rgb(16 41 63/.14);flex-wrap:wrap}
 .phones a{font:700 1.45rem/1 var(--head);padding:18px 0;white-space:nowrap}
 
+/* blog */
+.byline{display:block;margin-top:12px;font-size:1rem;color:var(--soft)}
+.hero.sub h1.long{font-size:clamp(1.9rem,1.1rem + 2vw,2.9rem)}
+.dialnav[aria-label="All articles"] a{padding-block:8px}
+.posts{list-style:none;margin:0;padding:0}
+.posts li{border-bottom:2px solid rgb(16 41 63/.14)}
+.posts a{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:20px clamp(28px,5vw,72px);align-items:center;padding:32px 0;text-decoration:none}
+.posts li:first-child a{padding-top:0}
+.posts .pic{display:block;aspect-ratio:1.7}
+.posts h2{font-size:clamp(1.5rem,1.2rem + 1vw,2.1rem);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.18em}
+.posts a:hover h2{text-decoration-thickness:4px}
+.posts .p{display:block;margin-top:12px;max-width:62ch}
+
 @media (max-width:1279px){
   .nav{display:none}
   .menu{display:block;margin-left:0}
@@ -333,7 +346,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--blue);outline-of
   .plans{grid-template-columns:1fr}
   .plans>div,.plans>div:first-child,.plans>div:last-child{padding-inline:0}
   .plans .mid{padding-inline:24px!important}
-  .three{grid-template-columns:1fr}
+  .three,.posts a{grid-template-columns:1fr}
   .coupons li{grid-template-columns:1fr;gap:12px}
   .coupons .btn{justify-self:start}
   .svc{gap:56px}
