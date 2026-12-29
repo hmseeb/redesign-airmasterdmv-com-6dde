@@ -97,8 +97,7 @@ summary::-webkit-details-marker{display:none}
 .set h3{margin:28px 0 10px;font-size:clamp(1.5rem,1.2rem + 1vw,2rem)}
 .set .links{margin-top:14px}
 .set:nth-child(2){text-align:center}
-.set:nth-child(1) .txt{padding-left:clamp(0px,4vw,64px)}
-.set:nth-child(3) .txt{padding-right:clamp(0px,4vw,64px);padding-left:clamp(0px,2vw,32px)}
+.set:nth-child(1) .txt,.set:nth-child(3) .txt{max-width:400px}
 .links a{font-weight:700;display:inline-block;padding-block:9px;margin-right:18px}
 .set:nth-child(2) .links a{margin-inline:9px}
 .strip+.rule{margin:44px 0 0}
@@ -317,7 +316,6 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--blue);outline-of
   .set:first-child figure{border-radius:50% 50% 28px 28px/60% 60% 28px 28px;aspect-ratio:1.45}
   .set:nth-child(2) figure{width:min(68%,300px);aspect-ratio:1}
   .set:last-child figure{border-radius:28px 28px 50% 50%/28px 28px 60% 60%;aspect-ratio:1.45}
-  .set .txt,.set:nth-child(1) .txt,.set:nth-child(3) .txt{padding:0}
   .plans{grid-template-columns:1fr}
   .plans>div,.plans>div:first-child,.plans>div:last-child{padding-inline:0}
   .plans .mid{padding-inline:24px!important}
