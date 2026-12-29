@@ -114,6 +114,8 @@ summary::-webkit-details-marker{display:none}
 .steps li::before{content:counter(s);display:block;font:800 3rem/1 var(--head);padding:52px 0 14px;letter-spacing:-.03em}
 .steps li::after{content:"";position:absolute;top:0;left:0;width:6px;height:44px;border-radius:6px;background:var(--c)}
 .steps p{margin-top:8px;font-size:1.0625rem;line-height:1.5}
+.night{--scale:linear-gradient(90deg,#5fa8e6,#7cc0ea 20%,#9ad0e2 40%,#e3c98a 55%,#f6ac55 70%,#f69a4c 85%,#f58a52);background:#10293f;color:#fff;padding-block:112px;margin-bottom:var(--sec)}
+.night p{color:#d5e3ec}
 
 /* area + hours */
 .area{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,5vw,80px);align-items:start}
@@ -333,6 +335,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--blue);outline-of
   body{font-size:1.0625rem}
   .steps{grid-template-columns:1fr;row-gap:0;margin-top:28px}
   .steps::before{display:none}
+  .night{padding-block:72px}
   .steps li{padding:0 0 30px 104px;min-height:96px;background:linear-gradient(180deg,var(--c) 3px,transparent 3px) 0 0/20px 12px no-repeat round}
   .steps li:last-child{padding-bottom:0}
   .steps li::before{position:absolute;left:52px;top:0;padding:0;font-size:2.6rem}
