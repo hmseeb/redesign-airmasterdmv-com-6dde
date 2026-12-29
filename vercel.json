@@ -1,23 +1,30 @@
 {
- "trailingSlash": false,
- "headers": [
-  {
-   "source": "/assets/am/(.*)",
-   "headers": [
+  "trailingSlash": false,
+  "headers": [
     {
-     "key": "Cache-Control",
-     "value": "public, max-age=31536000, immutable"
-    }
-   ]
-  },
-  {
-   "source": "/assets/fonts/(.*)",
-   "headers": [
+      "source": "/assets/am/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
     {
-     "key": "Cache-Control",
-     "value": "public, max-age=31536000, immutable"
+      "source": "/assets/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ],
+  "redirects": [
+    {
+      "source": "/admin",
+      "destination": "https://vision.leadrai.com/site-admin/site-fc6ddc0b4661cd3bc816faba2155d8907759",
+      "permanent": false
+    }
+  ]
 }
