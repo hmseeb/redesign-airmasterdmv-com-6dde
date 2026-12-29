@@ -18,6 +18,17 @@
     }, { threshold: 0.9 }).observe(hero);
   }
 
+  // Legal headings carry their section number ("01Agreement"); set it apart visually
+  document.querySelectorAll('.legalbody h2').forEach(function (h) {
+    var t = h.firstChild;
+    if (!t || t.nodeType !== 3 || !/^\d\d/.test(t.data)) return;
+    t.splitText(2);
+    var n = document.createElement('span');
+    n.className = 'num';
+    h.replaceChild(n, t);
+    n.appendChild(t);
+  });
+
   // Forms
   document.querySelectorAll('form[data-send]').forEach(function (form) {
     var out = form.querySelector('.status');
