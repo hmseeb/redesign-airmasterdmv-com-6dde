@@ -109,7 +109,7 @@ summary::-webkit-details-marker{display:none}
 
 /* steps on the scale */
 .steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);counter-reset:s;position:relative}
-.steps::before{content:"";position:absolute;left:0;right:0;top:0;height:22px;background:var(--scale);-webkit-mask:var(--ticks);mask:var(--ticks);--gap:calc((100% - 3px)/72)}
+.steps::before{content:"";position:absolute;left:0;right:0;top:0;height:22px;background:var(--scale);-webkit-mask:repeating-linear-gradient(90deg,#000 0 3px,transparent 3px calc(100%/84));mask:repeating-linear-gradient(90deg,#000 0 3px,transparent 3px calc(100%/84))}
 .steps li{counter-increment:s;padding:0 22px 0 0;position:relative}
 .steps li::before{content:counter(s);display:block;font:800 3rem/1 var(--head);padding:52px 0 14px;letter-spacing:-.03em}
 .steps li::after{content:"";position:absolute;top:0;left:0;width:6px;height:44px;border-radius:6px;background:var(--c)}
@@ -280,6 +280,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--blue);outline-of
 }
 @media (max-width:1100px){
   .steps{grid-template-columns:repeat(3,1fr);row-gap:36px}
+  .steps::before{-webkit-mask:repeating-linear-gradient(90deg,#000 0 3px,transparent 3px calc(100%/42));mask:repeating-linear-gradient(90deg,#000 0 3px,transparent 3px calc(100%/42))}
   .strip{--fh:210px}
   .more{grid-template-columns:1fr}
   .why,.area{grid-template-columns:1fr}
@@ -331,8 +332,8 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--blue);outline-of
 @media (max-width:640px){
   body{font-size:1.0625rem}
   .steps{grid-template-columns:1fr;row-gap:0;margin-top:28px}
-  .steps::before{width:20px;height:auto;bottom:0;right:auto;background:linear-gradient(180deg,#155fa6,#2b8ccb 20%,#6fb0c9 40%,#c9b27a 55%,#f0a63a 70%,#ee8420 85%,#dd5a17);-webkit-mask:repeating-linear-gradient(180deg,#000 0 3px,transparent 3px 12px);mask:repeating-linear-gradient(180deg,#000 0 3px,transparent 3px 12px)}
-  .steps li{padding:0 0 30px 104px;min-height:96px}
+  .steps::before{display:none}
+  .steps li{padding:0 0 30px 104px;min-height:96px;background:linear-gradient(180deg,var(--c) 3px,transparent 3px) 0 0/20px 12px no-repeat round}
   .steps li:last-child{padding-bottom:0}
   .steps li::before{position:absolute;left:52px;top:0;padding:0;font-size:2.6rem}
   .steps li::after{width:38px;height:6px;top:0}
