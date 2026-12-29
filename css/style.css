@@ -94,14 +94,20 @@ summary::-webkit-details-marker{display:none}
 .set:nth-child(2) figure{border-radius:999px;aspect-ratio:1;margin-inline:auto;max-width:100%}
 .set:last-child figure{border-radius:var(--round) calc(var(--fh)/2) calc(var(--fh)/2) var(--round)}
 .set:nth-child(2) .txt{max-width:var(--fh);margin-inline:auto}
-.set h3{margin:28px 0 10px;font-size:clamp(1.5rem,1.2rem + 1vw,2rem)}
+.set h3{margin:18px 0 10px;font-size:clamp(1.5rem,1.2rem + 1vw,2rem)}
 .set .links{margin-top:14px}
 .set:nth-child(2){text-align:center}
 .set:nth-child(1) .txt,.set:nth-child(3) .txt{max-width:400px}
 .links a{font-weight:700;display:inline-block;padding-block:9px;margin-right:18px}
 .set:nth-child(2) .links a{margin-inline:9px}
-.strip+.rule{margin:44px 0 0}
-.more{display:grid;grid-template-columns:repeat(2,1fr);gap:0 64px;margin-top:36px}
+/* selector scale under the photos: hot to cold, each large tick sits on the small-tick grid */
+.strip{position:relative}
+.strip::after{content:"";position:absolute;left:0;right:0;top:calc(var(--fh) + 24px);height:26px;background:linear-gradient(270deg,#155fa6,#2b8ccb 20%,#6fb0c9 40%,#c9b27a 55%,#f0a63a 70%,#ee8420 85%,#dd5a17);-webkit-mask:repeating-linear-gradient(90deg,#000 0 3px,transparent 3px calc(100%/42)) 0 0/calc(50% - 3px) 100% no-repeat,repeating-linear-gradient(90deg,#000 0 3px,transparent 3px calc(100%/13)) calc(50% + var(--fh)/4 + 10.5px) 0/calc(var(--fh)/2 + 27px) 100% no-repeat,repeating-linear-gradient(90deg,#000 0 3px,transparent 3px calc(100%/29)) 100% 0/calc(50% - var(--fh)/2 - 24px) 100% no-repeat;mask:repeating-linear-gradient(90deg,#000 0 3px,transparent 3px calc(100%/42)) 0 0/calc(50% - 3px) 100% no-repeat,repeating-linear-gradient(90deg,#000 0 3px,transparent 3px calc(100%/13)) calc(50% + var(--fh)/4 + 10.5px) 0/calc(var(--fh)/2 + 27px) 100% no-repeat,repeating-linear-gradient(90deg,#000 0 3px,transparent 3px calc(100%/29)) 100% 0/calc(50% - var(--fh)/2 - 24px) 100% no-repeat}
+.set{--c:#dd5a17}.set:nth-child(2){--c:#6fb0c9}.set:nth-child(3){--c:#155fa6}
+.set .txt{margin-top:24px}
+.set .txt::before{content:"";display:block;position:relative;z-index:1;width:6px;height:44px;border-radius:6px;background:var(--c)}
+.set:nth-child(2) .txt::before{margin-inline:auto}
+.more{display:grid;grid-template-columns:repeat(2,1fr);gap:0 64px;margin-top:48px}
 .more a{display:grid;grid-template-columns:minmax(150px,.7fr) 1fr;gap:20px;padding:20px 0;text-decoration:none;border-bottom:2px solid rgb(16 41 63/.14)}
 .more b{font:700 1.35rem/1.2 var(--head);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.22em}
 .more a:hover b{text-decoration-thickness:4px}
@@ -316,6 +322,11 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--blue);outline-of
   .set:first-child figure{border-radius:50% 50% 28px 28px/60% 60% 28px 28px;aspect-ratio:1.45}
   .set:nth-child(2) figure{width:min(68%,300px);aspect-ratio:1}
   .set:last-child figure{border-radius:28px 28px 50% 50%/28px 28px 60% 60%;aspect-ratio:1.45}
+  .strip::after{display:none}
+  .set:nth-child(1) .txt,.set:nth-child(3) .txt{max-width:none}
+  .set .txt{background:linear-gradient(90deg,var(--c) 3px,transparent 3px) 0 0/16px 26px round no-repeat}
+  .set:nth-child(2) .txt{background:repeating-linear-gradient(90deg,var(--c) 0 3px,transparent 3px calc(100%/14)) 0 0/100% 26px no-repeat}
+  .set:nth-child(2) .txt::before{margin-inline:50% 0}
   .plans{grid-template-columns:1fr}
   .plans>div,.plans>div:first-child,.plans>div:last-child{padding-inline:0}
   .plans .mid{padding-inline:24px!important}
